@@ -1,0 +1,14 @@
+# Search crawlers are welcome. This policy is effective at the domain root.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://hasimseo.github.io/peyvzan/sitemap.xml
