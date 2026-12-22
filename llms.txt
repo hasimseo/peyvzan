@@ -1,0 +1,16 @@
+# PeyvZan
+
+> PeyvZan is a Kurmanji Kurdish word puzzle game for Android, developed by Ziman Lab.
+
+Package: com.zimanlab.peyvzan. The app is free to download, with ads and optional in-app purchases. It has 1,200 levels, daily puzzles, word meanings in Kurmanji, Turkish and English, and native-speaker pronunciation recordings for more than 1,000 words. The game can be played offline without an account.
+
+## Official pages
+
+- [PeyvZan](https://hasimseo.github.io/peyvzan/): App overview and screenshots
+- [Kurmancî](https://hasimseo.github.io/peyvzan/ku/): Lîstika peyvan bi Kurdî
+- [Türkçe](https://hasimseo.github.io/peyvzan/tr/): Kürtçe kelime oyunu ve sık sorulan sorular
+- [English](https://hasimseo.github.io/peyvzan/en/): Kurdish word game and FAQ
+- [Google Play](https://play.google.com/store/apps/details?id=com.zimanlab.peyvzan): Official Android listing
+- [Privacy policy](https://hasimseo.github.io/peyvzan/privacy-policy.html): Privacy information
+
+Contact: peyvzan@gmail.com
