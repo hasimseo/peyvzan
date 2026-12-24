@@ -1,0 +1,39 @@
+﻿BASIN BÜLTENİ
+Hemen yayımlanabilir
+
+Peyv Zan: Kurmancî yeni bir bulmaca oyunu Google Play'de
+
+Ziman Lab, Peyv Zan oyununu yayımladı. Peyv Zan, tamamen Kurmancî (Hawar alfabesi) oynanan ücretsiz bir kelime oyunudur. 18.12.2026'dan beri Android telefonlar için Google Play'de.
+
+Oyunda çemberdeki harfleri parmağınla birleştirip kelimeler oluşturur ve bulmacayı doldurursun. Bulmacada olmayan doğru kelimeler bonus sayılır ve jeton kazandırır. Takılırsan jetonla bir harf açabilir ya da bir kelimenin anlamını ipucu olarak görebilirsin.
+
+Öne çıkanlar:
+• Dört mevsime yayılan bir haritada adım adım zorlaşan 1.200 seviye
+• Günlük bulmaca: her gün herkese aynı bulmaca, çözene ödül
+• Bulduğun her kelimenin anlamı Kurmancî, Türkçe ve İngilizce
+• Binden fazla kelimenin anadili konuşanlarca seslendirilmiş telaffuzu
+• Günlük ödüller, başarımlar ve günlük hatırlatma
+• Çevrimdışı oynanır: hesap ve internet gerekmez
+• Kurmancî, Türkçe ve İngilizce arayüz
+
+Oyun ücretsizdir ve reklam içerir. Reklamlar uygulama içi satın almayla kaldırılabilir.
+
+Kelime anlamları Wîkîferheng ve Wiktionary katkıcılarından gelir (CC BY-SA 4.0). Seslendirmeler Lingua Libre gönüllülerinin kayıtlarıdır.
+
+[GELİŞTİRİCİNİN SÖZÜ — kendi cümlelerinle doldur ya da sil.]
+
+KÜNYE
+Ad: Peyv Zan
+Geliştirici: Ziman Lab
+Platform: Android (Google Play)
+Fiyat: Ücretsiz (reklam ve uygulama içi satın alma var)
+Dil: Kurmancî (arayüz: Kurmancî, Türkçe, İngilizce)
+Yayın tarihi: 18.12.2026
+Google Play: https://play.google.com/store/apps/details?id=com.zimanlab.peyvzan
+Web: https://peyvzan.com
+Medya kiti: https://peyvzan.com/medya/
+Sosyal medya:
+Instagram: https://www.instagram.com/peyvzan/
+X: https://x.com/Peyvzan
+YouTube: https://www.youtube.com/@Peyvzan
+İletişim: peyvzan@gmail.com
