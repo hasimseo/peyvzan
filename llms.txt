@@ -13,4 +13,11 @@ Package: com.zimanlab.peyvzan. The app is free to download, with ads and optiona
 - [Google Play](https://play.google.com/store/apps/details?id=com.zimanlab.peyvzan): Official Android listing
 - [Privacy policy](https://hasimseo.github.io/peyvzan/privacy-policy.html): Privacy information
 
+## Press and media
+
+- [Media kit](https://hasimseo.github.io/peyvzan/medya/): Official press releases in Kurmancî, Turkish and English, downloadable logos, social media artwork, trailer, screenshots and ZIP archive.
+- [Kurmancî press release](https://hasimseo.github.io/peyvzan/medya/1-daxuyaniya-capemeniye-ku.txt)
+- [Turkish press release](https://hasimseo.github.io/peyvzan/medya/3-basin-bulteni-tr.txt)
+- [English press release](https://hasimseo.github.io/peyvzan/medya/4-press-release-en.txt)
+
 Contact: peyvzan@gmail.com

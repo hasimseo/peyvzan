@@ -5,6 +5,7 @@ Official public pages for the PeyvZan Android word game by Ziman Lab.
 - [Website (temporary GitHub Pages URL)](https://hasimseo.github.io/peyvzan/)
 - [Google Play](https://play.google.com/store/apps/details?id=com.zimanlab.peyvzan)
 - [Privacy policy](https://hasimseo.github.io/peyvzan/privacy-policy.html)
+- [Press and media kit](https://hasimseo.github.io/peyvzan/medya/)
 - [Sitemap](https://hasimseo.github.io/peyvzan/sitemap.xml)
 
 ## SEO / GEO
